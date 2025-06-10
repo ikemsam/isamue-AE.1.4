@@ -99,7 +99,7 @@ This application was successfully deployed to **Google Cloud Run** and is public
 
 ---
 
-## 📜 Our Development Journey: A Retrospective
+## 📜Development Journey: A Retrospective
 
 This project's development was a realistic simulation of a real-world engineering challenge, defined by adaptation and problem-solving:
 
